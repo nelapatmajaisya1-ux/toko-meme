@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Beauty Meysha — Skincare & Makeup Original</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div>Gratis Ongkir & Voucher Diskon 10% • Kode: <strong>MEYSHA10</strong></div>
+      <div>CS: 0812-3456-7890 | <a href="admin.html" style="text-decoration:underline;">Panel Admin</a></div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand" onclick="showCustomerView('home')">💄 Toko Beauty Meysha</div>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Cari serum, lip cream, cushion..." onkeydown="if(event.key==='Enter') doSearch()">
+        <button onclick="doSearch()">Cari</button>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-btn" onclick="showCustomerView('cart')">
+          🛒 <span id="nav-cart-badge" class="badge-count">0</span>
+        </button>
+        <div id="nav-auth-area" style="display:flex;gap:8px;align-items:center;"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app-root"></main>
+
+  <footer>
+    <div class="container">
+      <strong>Toko Beauty Meysha</strong> — Cantik Alami &amp; Glowing Setiap Hari<br>
+      Jl. Khatib Sulaiman No. 88, Padang • Hosted on GitHub Pages
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    initCustomerApp();
+  </script>
+</body>
+</html>

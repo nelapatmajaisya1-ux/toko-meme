@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — Toko Beauty Meysha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner" style="justify-content:space-between;">
+      <div class="brand" onclick="showAdminTab('dashboard')">⚙️ Admin — Toko Beauty Meysha</div>
+      <div class="nav-actions" style="flex-wrap:wrap;">
+        <button class="nav-btn" onclick="showAdminTab('dashboard')">Dashboard</button>
+        <button class="nav-btn" onclick="showAdminTab('products')">Produk</button>
+        <button class="nav-btn" onclick="showAdminTab('orders')">Pesanan</button>
+        <button class="nav-btn" onclick="showAdminTab('reports')">Laporan</button>
+        <a href="index.html" class="nav-btn">Lihat Toko</a>
+        <button class="nav-btn" onclick="logout()">Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="admin-root" style="margin-top:20px;"></main>
+
+  <div id="toast-container"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    initAdminApp();
+  </script>
+</body>
+</html>
